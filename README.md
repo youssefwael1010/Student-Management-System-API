@@ -35,7 +35,3 @@ A RESTful Web API built with **ASP.NET Core** to manage students, courses, and e
    ```bash
    dotnet run
    ```
-
-**Youssef Wael**
-
-[GitHub Profile](https://github.com/youssefwael1010)
